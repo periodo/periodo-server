@@ -5,7 +5,7 @@ Werkzeug==3.1.9
 bleach==6.4.0
 feedgen==1.0.0
 gunicorn==27.0.1
-httpx==0.28.1
+httpx==0.29.0
 jsonpatch==1.46
 marshmallow==4.3.1
 pytest==9.2.0
